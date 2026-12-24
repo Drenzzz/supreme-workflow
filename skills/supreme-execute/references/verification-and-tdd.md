@@ -33,6 +33,14 @@ When the plan specifies RED/GREEN verification, or when adding testable business
 - Tests must clean up after themselves
 - Tests must not modify production data
 
+## Debugging a Failure (before fixing)
+
+When a test, build, or run fails and the cause is not obvious, do not patch code on a guess:
+1. Reproduce the failure first (same command, same input) and record the exact output.
+2. Isolate the smallest case that shows it; state the suspected cause separately from what was observed.
+3. Fix the identified cause, re-run the reproduction, then the targeted test and build gate.
+If the failure cannot be reproduced, say so and report evidence instead of applying a speculative fix.
+
 ## Verification and Review Gate
 
 This skill includes a Verify Mode. Verification is not just running commands; it proves planned behavior and guards against regressions.

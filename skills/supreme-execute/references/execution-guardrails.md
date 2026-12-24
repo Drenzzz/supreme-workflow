@@ -47,6 +47,13 @@ Add comments sparingly: only where the why is unclear, one or two lines. No bann
 
 After modifying: review diff, ensure only intended changes exist, check for generated noise. Never perform broad formatting unless explicitly planned.
 
+## Economy
+
+Solve the step with the least new surface: reuse existing helpers, patterns, and dependencies
+before adding new ones; prefer the smallest change that fully satisfies the requirement.
+Economy applies to the solution, not to understanding or verification — never skip reading
+context, tests, or the build gate to save effort.
+
 ## Dependency Rules
 
 Do not add dependencies unless plan explicitly says so. If dependency is planned: use existing package manager, update lockfile if appropriate, report lockfile changes, verify import/use, avoid unnecessary packages. If dependency install fails, stop.

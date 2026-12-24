@@ -35,6 +35,15 @@ Severity rules:
 - **medium**: real risk or incomplete implementation that needs planning
 - **low**: maintainability, documentation, or test-quality issue with limited immediate impact
 
+## Performance and Trust-Boundary Checks
+
+- Performance findings need a measured baseline (timing, profile, bundle size, query count).
+  "Code looks slow" without a measurement is not a finding; speculative micro-optimization
+  is an anti-pattern, not a fix.
+- Authorization and input validation must be enforced at the server/interface boundary.
+  Client- or UI-side guards are UX only and can be bypassed; never treat them as the
+  security control. Flag a missing server-side check as a finding with evidence location.
+
 ## Language-Specific Review Rules
 
 After repository discovery, detect primary language(s) and apply only relevant targeted checks. These rules guide inspection; do not report checklist items unless there is concrete evidence, requirement impact, security impact, reliability impact, or regression risk.
