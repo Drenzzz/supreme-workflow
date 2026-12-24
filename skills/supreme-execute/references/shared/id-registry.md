@@ -7,7 +7,9 @@ for newly discovered items.
 
 | Prefix | Owned by | Meaning |
 |--------|----------|---------|
-| SRC-001 | supreme-analysis, supreme-blueprint | Verified source |
+| SRC-001 | supreme-research, supreme-analysis, supreme-blueprint | Verified source |
+| FACT-001 | supreme-research | Verified fact (observed, sourced) |
+| OPT-001 | supreme-research | Compared option in a research report |
 | REQ-001 | supreme-analysis | Requirement |
 | CON-001 | supreme-analysis | Global constraint |
 | ASM-001 | all skills | Assumption (inferred, not stated) |

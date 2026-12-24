@@ -1,22 +1,23 @@
 # supreme-workflow
 
-Rantai lima skill agent: dari dokumen planning sampai kode terverifikasi,
+Rantai enam skill agent: dari dokumen planning sampai kode terverifikasi,
 dengan traceability di setiap langkah dan handoff contract antar-skill.
 
-Five agent skills chaining planning documents to verified code, with
+Six agent skills chaining planning documents to verified code, with
 traceability at every step and a machine-readable handoff between skills.
 
 ## Pipeline
 
 | Skill | Peran | Input -> Output |
 |-------|-------|-----------------|
+| `supreme-research` | Pengumpulan bukti terverifikasi sebelum planning | pertanyaan/konteks -> evidence matrix (SRC/FACT/OPT) |
 | `supreme-blueprint` | Authoring dokumen planning 00-09 dari nol (greenfield) | ide proyek -> `00-vision.md` ... `09-post-mvp-plan.md` |
 | `supreme-analysis` | Ekstraksi requirement baseline dari dokumen yang sudah ada | dokumen -> requirement matrix (REQ/CON/ASM/OQ/RISK/CF) |
 | `supreme-audit` | Perbandingan baseline vs kode aktual berbasis bukti | baseline + repo -> status per requirement + `FIND-XXX` |
 | `supreme-planning` | Konversi gap audit menjadi step eksekusi deterministik | findings -> plan `STEP-XXX` + verifikasi + pesan commit |
 | `supreme-execute` | Implementasi plan yang disetujui, dalam guardrails | plan -> kode + bukti verifikasi per step |
 
-Urutan rantai: **blueprint -> analysis -> audit -> planning -> execute**.
+Urutan rantai: **research -> blueprint -> analysis -> audit -> planning -> execute**.
 Mode turunan: `supreme-review` (di audit), `supreme-refine` (di planning),
 `supreme-verify` (di execute).
 
@@ -52,6 +53,7 @@ saat sesi dimulai.
 
 ```text
 skills/
+  supreme-research/    SKILL.md + references/ (+ shared/)
   supreme-blueprint/   SKILL.md + references/ (+ shared/)
   supreme-analysis/
   supreme-audit/

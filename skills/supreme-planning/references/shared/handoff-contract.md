@@ -10,6 +10,9 @@ fields it owns; unknown fields are omitted, not invented.
   "skill": "<skill-name>",
   "project": "<name>",
   "mode": "<skill mode>",
+  "source_ids": [],
+  "fact_ids": [],
+  "option_ids": [],
   "requirement_ids": [],
   "constraint_ids": [],
   "assumption_ids": [],
@@ -24,9 +27,10 @@ fields it owns; unknown fields are omitted, not invented.
 }
 ~~~
 
-Chain order: supreme-blueprint -> supreme-analysis -> supreme-audit ->
+Chain order: supreme-research -> supreme-blueprint -> supreme-analysis -> supreme-audit ->
 supreme-planning -> supreme-execute.
 
+- supreme-research hands off verified SRC/FACT evidence to supreme-blueprint (authoring) or supreme-analysis (baseline).
 - supreme-blueprint hands off planning documents (00-09) to supreme-analysis.
 - supreme-analysis hands off the requirement baseline to supreme-audit.
 - supreme-audit hands off FIND-XXX findings to supreme-planning (Audit Basis).

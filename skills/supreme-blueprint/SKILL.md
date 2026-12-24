@@ -2,8 +2,7 @@
 name: supreme-blueprint
 description: >
   Author compact, stack-neutral planning documents (00-09) for a new or rebuilt
-  project before any code exists. Entry point of the supreme-workflow chain:
-  feeds supreme-analysis, which turns the documents into a requirement baseline.
+  project before any code exists. Second step of the supreme-workflow chain: it consumes verified evidence from supreme-research, then feeds supreme-analysis, which turns the documents into a requirement baseline.
   Supports lightweight, standard, and formal planning for new builds, rebuilds,
   migrations, enterprise systems, regulated products, internal tools, APIs,
   mobile apps, desktop apps, data platforms, AI/ML systems, libraries, CLIs,
@@ -33,6 +32,8 @@ or rebuilt project (greenfield). To analyze documents that already exist, use
 document set; pick the entry point that matches the source.
 
 ## 1. Collect Input
+
+If verified evidence exists (supreme-research output, audited repo, approved docs), consume it as SRC-XXX sources instead of asking again. If key facts are missing or unverified (stack, data, users, constraints), route the user to `supreme-research` first rather than guessing, unless the gap is a quick clarifying question.
 
 Ask user for missing essentials, or extract from context:
 

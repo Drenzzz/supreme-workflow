@@ -29,6 +29,7 @@ Output becomes the source of truth for Supreme Audit, Supreme Planning, and Supr
 - Identify assumptions, constraints, and open questions
 - Prepare input for codebase audit or implementation planning
 - The input is missing entirely (greenfield, no document yet): hand off to `supreme-blueprint` to author the planning documents first, then return here to analyze them
+- Evidence (not documents) is what is missing: hand off to `supreme-research` to gather verified SRC/FACT sources, then return here to extract the baseline
 
 ## 2. Operating Mode
 
