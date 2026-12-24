@@ -29,7 +29,7 @@ Do not put large refactors before behavior unless required.
 
 ## Refine and De-Risk the Plan
 
-This skill includes `supreme-refine`. Before presenting the final plan, refine using these gates:
+This skill includes a Refine Mode. Before presenting the final plan, refine using these gates:
 
 - **Coverage gate**: every `partial`/`missing` requirement and relevant review finding is covered by at least one step, or explicitly deferred.
 - **Atomicity gate**: split steps that mix unrelated concerns; merge steps too small to verify independently.
@@ -39,7 +39,7 @@ This skill includes `supreme-refine`. Before presenting the final plan, refine u
 - **Scope gate**: include an explicit out-of-scope list to prevent implementation drift.
 - **Basis gate**: every step's `Audit Basis` references a real `FIND-XXX` from the audit, or states why no finding applies.
 
-`supreme-refine` is the refinement mode of this skill, not a separate skill.
+Refine Mode is part of this skill, not a separate skill.
 Activate it when the user asks to refine, improve, or re-review an existing plan.
 Preserve valid steps, fix weak steps, reorder dependencies, add missing
 verification, and mark what changed. Do not restart from scratch.

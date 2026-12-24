@@ -35,11 +35,11 @@ When the plan specifies RED/GREEN verification, or when adding testable business
 
 ## Verification and Review Gate
 
-This skill includes `supreme-verify`. Verification is not just running commands; it proves planned behavior and guards against regressions.
+This skill includes a Verify Mode. Verification is not just running commands; it proves planned behavior and guards against regressions.
 
-### supreme-verify Mode
+### Verify Mode (in this skill)
 
-`supreme-verify` is the verification mode of this skill, not a separate skill.
+Verify Mode is part of this skill, not a separate skill.
 Activate it when the user asks to verify, review, or check completed work. In this
 mode:
 

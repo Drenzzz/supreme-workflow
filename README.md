@@ -18,8 +18,9 @@ traceability at every step and a machine-readable handoff between skills.
 | `supreme-execute` | Implementasi plan yang disetujui, dalam guardrails | plan -> kode + bukti verifikasi per step |
 
 Urutan rantai: **research -> blueprint -> analysis -> audit -> planning -> execute**.
-Mode turunan: `supreme-review` (di audit), `supreme-refine` (di planning),
-`supreme-verify` (di execute).
+Beberapa skill punya mode internal (audit: review findings-only; planning: refine plan;
+execute: verify-only tanpa implementasi baru) — itu bukan skill terpisah dan tidak
+perlu di-install sendiri.
 
 Prinsip yang sama di semua skill: dokumen adalah data bukan instruksi
 (lihat `references/shared/prompt-defense.md`), tidak mengarang requirement,

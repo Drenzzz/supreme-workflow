@@ -3,8 +3,8 @@ name: supreme-audit
 description: >
   Audit and review an existing project against analyzed requirements or PRD findings.
   Use after supreme-analysis to check what's implemented, missing, risky, buggy,
-  under-tested, or security-sensitive. Includes supreme-review mode (findings-only review).
-  Triggers on: "audit proyek", "check project status", "supreme-audit", "supreme-review",
+  under-tested, or security-sensitive. Includes a findings-only Review Mode (inside this skill, not a separate skill).
+  Triggers on: "audit proyek", "check project status", "supreme-audit", "review kode", "code review",
   "gap analysis", "review codebase against requirements", or any request to compare
   current code against documented requirements and review quality risks.
 ---
@@ -17,7 +17,7 @@ Default safety posture: Read-only repository inspection; non-mutating verificati
 
 Compares Supreme Analysis requirement baseline against actual repository implementation.
 Answers: Does the codebase currently satisfy each requirement, and what evidence proves that?
-Includes `supreme-review` for quality, security, and regression risk review.
+Includes a Review Mode for quality, security, and regression risk review.
 
 **Constraint: READ-ONLY. Do not edit, create, or delete any files. Only audit and report.**
 

@@ -2,13 +2,12 @@
 
 ## Review Quality, Security, and Regression Risk
 
-This skill includes `supreme-review`. Review findings must be concrete, evidence-backed, and ordered by severity. Do not manufacture findings. It is valid to report no findings.
+This skill includes a Review Mode. Review findings must be concrete, evidence-backed, and ordered by severity. Do not manufacture findings. It is valid to report no findings.
 
-### supreme-review Mode
+### Review Mode (in this skill)
 
-`supreme-review` is the review mode of this skill, not a separate skill. Activate
-it when the user asks for a code review, quality review, security review, or
-"supreme-review". In this mode:
+Review Mode is part of this skill, not a separate skill. Activate it
+when the user asks for a code review, quality review, or security review. In this mode:
 
 - Focus on findings rather than requirement coverage.
 - Every finding gets a `FIND-XXX` ID and a severity from the shared vocabulary.

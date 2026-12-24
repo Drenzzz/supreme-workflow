@@ -3,9 +3,9 @@ name: supreme-planning
 description: >
   Create and refine a structured implementation plan from analysis and audit results.
   Use after supreme-analysis and supreme-audit to produce, improve, de-risk, and sequence
-  step-by-step implementation with verification and commit messages. Includes supreme-refine
-  mode (refine an existing plan without restarting). Triggers on: "buat planning", "create implementation plan", "supreme-planning",
-  "supreme-refine", "rencana implementasi", "refine plan", "step-by-step plan", or any
+  step-by-step implementation with verification and commit messages. Includes a Refine Mode
+  (refine an existing plan without restarting). Triggers on: "buat planning", "create implementation plan", "supreme-planning",
+  "perbaiki planning", "rencana implementasi", "refine plan", "step-by-step plan", or any
   request to plan or improve how to implement analyzed requirements.
 ---
 
@@ -15,7 +15,7 @@ Version: 2.0
 Primary role: Executable implementation planning from audit gaps
 Default safety posture: Read-only; no repository mutation
 
-Converts Supreme Audit gaps into a deterministic implementation plan that Supreme Execute can follow safely. Includes `supreme-refine` for plan quality gates.
+Converts Supreme Audit gaps into a deterministic implementation plan that Supreme Execute can follow safely. Includes a Refine Mode for plan quality gates.
 
 **Constraint: READ-ONLY. Do not edit, create, or delete any files. Only plan.**
 

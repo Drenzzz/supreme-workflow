@@ -3,9 +3,9 @@ name: supreme-execute
 description: >
   Execute and verify implementation steps from the supreme-planning output.
   Use after supreme-planning to implement code changes, create files, validate outcomes,
-  inspect diffs, and optionally commit completed steps. Includes supreme-verify mode
-  (verify or review completed work without new implementation). Triggers on: "eksekusi planning", "execute plan", "supreme-execute", "supreme-verify",
-  "jalankan planning", "implement the plan", "verify implementation", "start coding",
+  inspect diffs, and optionally commit completed steps. Includes a Verify Mode
+  (verify or review completed work without new implementation). Triggers on: "eksekusi planning", "execute plan", "supreme-execute",
+  "jalankan planning", "implement the plan", "verify hasil", "start coding",
   or any request to implement and verify planned steps.
 ---
 
@@ -15,7 +15,7 @@ Version: 2.0
 Primary role: Safe implementation and verification of an approved Supreme plan
 Default safety posture: Repository mutation allowed only within approved plan and guardrails
 
-Implements an approved Supreme Planning execution plan safely. Acts as an interpreter of the plan, not a free-form coding agent. Includes `supreme-verify` for verification and review gates.
+Implements an approved Supreme Planning execution plan safely. Acts as an interpreter of the plan, not a free-form coding agent. Includes a Verify Mode for verification and review gates.
 
 **Access: FULL. Read, edit, create files. Delete files only when plan explicitly requires deletion. Git commit allowed only for completed plan steps.**
 
