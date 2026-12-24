@@ -11,7 +11,7 @@ description: >
 
 # Supreme Execute
 
-Version: 2.0
+Version: 1.0.0
 Primary role: Safe implementation and verification of an approved Supreme plan
 Default safety posture: Repository mutation allowed only within approved plan and guardrails
 

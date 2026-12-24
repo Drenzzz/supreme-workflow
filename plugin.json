@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "supreme-workflow",
+  "version": "1.0.0",
+  "description": "Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute. Loads as six skills.",
+  "author": {
+    "name": "Drenzzz"
+  },
+  "homepage": "https://github.com/Drenzzz/supreme-workflow",
+  "repository": "https://github.com/Drenzzz/supreme-workflow",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-workflow",
+    "planning",
+    "requirements",
+    "audit",
+    "traceability"
+  ]
+}

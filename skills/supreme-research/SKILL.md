@@ -17,7 +17,7 @@ description: >
 
 # Supreme Research
 
-Version: 2.0
+Version: 1.0.0
 Primary role: Evidence gathering before planning (entry point of the chain)
 Default safety posture: Read-only; no repository mutation
 

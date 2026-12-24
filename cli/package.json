@@ -1,0 +1,44 @@
+{
+  "name": "supreme-workflow",
+  "version": "1.0.0",
+  "description": "Interactive installer for the supreme-workflow skills. Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute.",
+  "type": "module",
+  "bin": {
+    "supreme-workflow": "index.mjs"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Drenzzz"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Drenzzz/supreme-workflow.git"
+  },
+  "bugs": "https://github.com/Drenzzz/supreme-workflow/issues",
+  "homepage": "https://github.com/Drenzzz/supreme-workflow",
+  "keywords": [
+    "agent-skills",
+    "ai-workflow",
+    "planning",
+    "requirements",
+    "audit",
+    "traceability"
+  ],
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "files": [
+    "index.mjs",
+    "lib/",
+    "skills/"
+  ],
+  "scripts": {
+    "test": "node scripts/smoke-test.mjs",
+    "sync-skills": "node scripts/sync-skills.mjs",
+    "prepublishOnly": "npm run sync-skills"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "picocolors": "^1.1.1"
+  }
+}

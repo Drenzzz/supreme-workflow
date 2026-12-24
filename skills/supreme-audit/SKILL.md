@@ -11,7 +11,7 @@ description: >
 
 # Supreme Audit
 
-Version: 2.0
+Version: 1.0.0
 Primary role: Requirement coverage audit and quality review against a codebase
 Default safety posture: Read-only repository inspection; non-mutating verification only
 

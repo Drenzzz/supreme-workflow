@@ -1,0 +1,15 @@
+{
+  "name": "supreme-workflow",
+  "description": "The supreme-workflow skills/plugin. Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute.",
+  "owner": {
+    "name": "Drenzzz"
+  },
+  "plugins": [
+    {
+      "name": "supreme-workflow",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute. Loads as six skills."
+    }
+  ]
+}

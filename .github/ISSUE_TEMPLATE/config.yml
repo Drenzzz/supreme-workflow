@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to install supreme-workflow
+    url: https://github.com/Drenzzz/supreme-workflow/blob/main/GUIDE.md
+    about: The from-zero walkthrough, covering every install route.
+  - name: How to contribute
+    url: https://github.com/Drenzzz/supreme-workflow/blob/main/CONTRIBUTING.md
+    about: What a change has to satisfy before it can be reviewed.
+  - name: Security
+    url: https://github.com/Drenzzz/supreme-workflow/blob/main/SECURITY.md
+    about: Deliberate behavior and how to report a problem.

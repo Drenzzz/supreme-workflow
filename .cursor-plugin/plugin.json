@@ -1,0 +1,22 @@
+{
+  "name": "supreme-workflow",
+  "displayName": "supreme-workflow",
+  "description": "Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute. Loads as six skills.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Drenzzz"
+  },
+  "homepage": "https://github.com/Drenzzz/supreme-workflow",
+  "repository": "https://github.com/Drenzzz/supreme-workflow",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-workflow",
+    "planning",
+    "requirements",
+    "audit",
+    "traceability"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

@@ -1,0 +1,20 @@
+name: Rule gap
+description: A skill produced invented, vague, or untraceable output.
+labels: [rule-gap]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did the skill do wrong?
+      description: Quote the output and name the skill and prompt.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What evidence was missing or misused?
+  - type: textarea
+    id: suggest
+    attributes:
+      label: Suggested rule
+      description: The smallest rule that would prevent this.

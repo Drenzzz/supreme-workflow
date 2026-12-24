@@ -11,7 +11,7 @@ description: >
 
 # Supreme Analysis
 
-Version: 2.0
+Version: 1.0.0
 Primary role: Requirement extraction and baseline creation
 Default safety posture: Read-only; no repository mutation
 

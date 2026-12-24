@@ -20,6 +20,10 @@ description: >
 
 # Supreme Blueprint
 
+Version: 1.0.0
+Primary role: Planning-document authoring (greenfield)
+Default safety posture: Read-only; authoring output only, no code changes
+
 Generate planning documentation that fits the project type, scale, lifecycle,
 risk, interfaces, data needs, and compliance context. Keep the output compact:
 prefer the core 00-07 file set, add `08` for a UI and `09` for a backlog, and use

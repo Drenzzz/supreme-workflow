@@ -1,0 +1,28 @@
+{
+  "name": "supreme-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "cline": {
+    "plugins": [
+      {
+        "paths": [
+          "./.cline-plugin/plugin.js"
+        ],
+        "capabilities": [
+          "skills"
+        ]
+      }
+    ]
+  }
+}

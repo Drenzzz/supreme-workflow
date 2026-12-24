@@ -1,0 +1,25 @@
+name: Bug report
+description: Something installed or behaved wrongly.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The command you ran and what it printed.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: supreme-workflow version
+      description: Output of npx supreme-workflow --version
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: skill
+    attributes:
+      label: Which skill was involved?
+      description: Folder name (supreme-*) or the prompt that triggered it.

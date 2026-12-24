@@ -11,7 +11,7 @@ description: >
 
 # Supreme Planning
 
-Version: 2.0
+Version: 1.0.0
 Primary role: Executable implementation planning from audit gaps
 Default safety posture: Read-only; no repository mutation
 

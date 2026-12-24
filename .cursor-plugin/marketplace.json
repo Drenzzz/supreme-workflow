@@ -1,0 +1,16 @@
+{
+  "name": "supreme-workflow",
+  "owner": {
+    "name": "Drenzzz"
+  },
+  "metadata": {
+    "description": "The supreme-workflow plugin for Cursor. Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute."
+  },
+  "plugins": [
+    {
+      "name": "supreme-workflow",
+      "source": ".",
+      "description": "Evidence-first workflow skills for AI coding agents: research, blueprint, analysis, audit, planning, execute. Loads as six skills."
+    }
+  ]
+}
